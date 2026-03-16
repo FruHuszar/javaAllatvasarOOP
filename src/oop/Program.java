@@ -1,7 +1,12 @@
 package oop;
 public class Program {
     public static void main(String[] args) {
-        Egyenlet e = new Egyenlet(3.5, 0.5, 4/3, 100, 100);
+        
+        // Óra munka utáni otthoni javítások:
+        // Nem működött a számítás jól a 4/3 miatt (Típuskonverzió)
+        
+        Egyenlet e = new Egyenlet(3.5, 0.5, 4.0/3, 100, 100);
+        
         BruteForce bf = new BruteForce(e);
 
         bf.Megoldo();
@@ -13,9 +18,9 @@ public class Program {
             
         }
 
-        //teszt:
-        String visszateres = e.vanMegoldas(5, 53, 42) ? "van megoldás" : "nincs megoldás";
-        System.out.println("Ennyi db sertés: 5 | kecske: 53 | juh:42 " + visszateres);
+        // teszt:
+        // String visszateres = e.vanMegoldas(5, 53, 42) ? "van megoldás" : "nincs megoldás";
+        // System.out.println("Ennyi db sertés: 5 | kecske: 53 | juh:42 " + visszateres);
 
     }
 }

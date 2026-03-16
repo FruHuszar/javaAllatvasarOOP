@@ -1,12 +1,12 @@
 package oop;
 public class Egyenlet {
     
-    double sertes = 3.5;
-    double kecske = 0.5;
-    double juh = 4.0/3;
+    private double sertes = 3.5;
+    private double kecske = 0.5;
+    private double juh = 4.0/3;
 
-    int maxPenz = 100;
-    int maxDb = 100;
+    private int maxPenz = 100;
+    private int maxDb = 100;
 
     public Egyenlet(double sertes, double kecske, double juh, int maxPenz, int maxDb) {
         this.sertes = sertes;

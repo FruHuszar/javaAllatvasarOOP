@@ -6,13 +6,14 @@ public class ProgramKijavitott {
         //kecskéből max 98-sertésdb lehet, nem lehet 200
         //juhDb hármasával jó csak
         //1 millió futásból 53k lett 
-        //Hiba: Juh 4/3 (1 és harmad) az ára nem 1.3
+        //Hiba: Juh 4/3 (1 és harmad) az ára nem 1.3 
         
         double sertes = 3.5;
         double kecske = 0.5;
         double juh = 4.0/3;
         
         int sDb,kDb,jDb; 
+        
         int maxPenz = 100;
         int maxDb = 100;
         

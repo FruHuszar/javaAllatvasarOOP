@@ -7,7 +7,7 @@ public class Megoldas {
         this.kDb = kDb;
         this.jDb = jDb;
     }
-
+    
     public int getsDb() { return sDb; }
     public int getkDb() { return kDb; }
     public int getjDb() { return jDb; }
